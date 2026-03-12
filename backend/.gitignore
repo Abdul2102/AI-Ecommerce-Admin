@@ -1,0 +1,22 @@
+# Logs
+logs
+*.log
+
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.test
+.env.production
+
+# Uploads
+uploads/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
